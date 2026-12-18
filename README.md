@@ -70,7 +70,7 @@
 
 
 <!--START_SECTION:waka-->
-<table border="1" cellspacing="0" cellpadding="20" align="center" style="border:1px solid #ccc;"><tbody><tr align="center"><td colspan=7>Total coding time in the last 7 days : 57 hrs 52 mins</td></tr><tr><td>12月10号 <br> 星期四</td><td>12月11号 <br> 星期五</td><td>12月12号 <br> 星期六</td><td>12月13号 <br> 星期日</td><td>12月14号 <br> 星期一</td><td>12月15号 <br> 星期二</td><td>12月16号 <br> 星期三</td></tr><tr><td>9 hrs 17 mins</td><td>10 hrs 7 mins</td><td>4 hrs 29 mins</td><td>2 hrs 35 mins</td><td>9 hrs 49 mins</td><td>10 hrs 11 mins</td><td>11 hrs 21 mins</td></tr></tbody></table>
+<table border="1" cellspacing="0" cellpadding="20" align="center" style="border:1px solid #ccc;"><tbody><tr align="center"><td colspan=7>Total coding time in the last 7 days : 58 hrs 53 mins</td></tr><tr><td>12月11号 <br> 星期五</td><td>12月12号 <br> 星期六</td><td>12月13号 <br> 星期日</td><td>12月14号 <br> 星期一</td><td>12月15号 <br> 星期二</td><td>12月16号 <br> 星期三</td><td>12月17号 <br> 星期四</td></tr><tr><td>10 hrs 7 mins</td><td>4 hrs 29 mins</td><td>2 hrs 35 mins</td><td>9 hrs 49 mins</td><td>10 hrs 11 mins</td><td>11 hrs 21 mins</td><td>10 hrs 18 mins</td></tr></tbody></table>
 <!--END_SECTION:waka-->
 
 
